@@ -1,8 +1,8 @@
-# Key Logger 🔐
+# Key Logger 
 
 Um programa Python que registra as teclas pressionadas e envia os logs via email. **PROJETO EXCLUSIVAMENTE EDUCACIONAL.**
 
-## ⚠️ AVISO LEGAL CRÍTICO
+##  AVISO LEGAL CRÍTICO
 
 **Este projeto é APENAS para fins educacionais e de pesquisa de segurança defensiva.**
 
@@ -13,18 +13,18 @@ O uso não autorizado deste software para:
 - Violar privacidade de pessoas
 
 **É CRIME e pode resultar em:**
-- ⚠️ Prisão e encarcercação
-- 💰 Multas significativas
-- 📋 Antecedentes criminais
-- ⚖️ Processos civis e criminais
+-  Prisão e encarcercação
+-  Multas significativas
+-  Antecedentes criminais
+-  Processos civis e criminais
 
 **Use apenas em seu próprio dispositivo para fins educacionais!**
 
-## 📋 Descrição
+##  Descrição
 
 Key Logger é um programa Python que captura as teclas pressionadas no teclado e as registra em memória. Quando um limite é atingido, o programa envia o log automaticamente via email usando SMTP.
 
-## 🎯 Funcionalidade
+##  Funcionalidade
 
 - ✅ Captura em tempo real de teclas pressionadas
 - ✅ Registro de caracteres especiais
@@ -34,7 +34,7 @@ Key Logger é um programa Python que captura as teclas pressionadas no teclado e
 - ✅ Limite configurável de caracteres antes do envio
 - ✅ Integração com Gmail SMTP
 
-## 🛠️ Requisitos
+##  Requisitos
 
 - **Python 3.x**
 - **pynput** - Biblioteca para captura de teclado
@@ -46,7 +46,7 @@ Key Logger é um programa Python que captura as teclas pressionadas no teclado e
 pip install pynput
 ```
 
-## ⚙️ Configuração
+##  Configuração
 
 ### Editar Credenciais do Gmail
 
@@ -65,7 +65,7 @@ email_char_limit = 1000                 # Caracteres antes de enviar
 3. Copy a senha gerada
 4. Cole a senha no código
 
-## 🚀 Como usar (Ambiente Educacional Controlado)
+##  Como usar (Ambiente Educacional Controlado)
 
 ```bash
 python main.py
@@ -73,7 +73,7 @@ python main.py
 
 O programa começará a capturar teclas imediatamente e rodará indefinidamente até pressionar `ESC`.
 
-## 📝 Estrutura do Código
+##  Estrutura do Código
 
 ### `main.py`
 
@@ -121,7 +121,7 @@ Verificar se atingiu limite
 Se sim → send_log() → Envia email → Limpa log
 ```
 
-## 📊 Formato do Log Enviado
+##  Formato do Log Enviado
 
 ```
 olaseunomedeusuáriominhasenh asenhadomeubancodigenhadobanconumero12345
@@ -129,7 +129,7 @@ olaseunomedeusuáriominhasenh asenhadomeubancodigenhadobanconumero12345
 
 Log acumulado em memória e enviado quando atinge 1000 caracteres.
 
-## 🔑 Teclas Especiais Capturadas
+##  Teclas Especiais Capturadas
 
 | Tecla | Representação |
 |-------|---------------|
@@ -144,7 +144,7 @@ Log acumulado em memória e enviado quando atinge 1000 caracteres.
 | Alt | `<alt>` |
 | Ctrl | `<ctrl>` |
 
-## 💡 Como Funciona
+##  Como Funciona
 
 1. **Inicialização** - Conecta ao servidor SMTP do Gmail
 2. **Listener Ativo** - Listener do pynput fica em background capturando teclado
@@ -152,7 +152,7 @@ Log acumulado em memória e enviado quando atinge 1000 caracteres.
 4. **Envio Automático** - Quando atinge 1000 caracteres, envia via email
 5. **Continuidade** - Continua capturando indefinidamente
 
-## ⚠️ Riscos e Implicações
+##  Riscos e Implicações
 
 ### Técnicas de Defesa
 
@@ -174,7 +174,7 @@ Log acumulado em memória e enviado quando atinge 1000 caracteres.
 - Câmera/microfone ativando sozinhos
 - Consumo anormal de dados
 
-## 🎓 Conceitos de Segurança Demonstrados
+##  Conceitos de Segurança Demonstrados
 
 **Conceitos Maliciosos:**
 - Captura de teclado sem consentimento
@@ -188,7 +188,7 @@ Log acumulado em memória e enviado quando atinge 1000 caracteres.
 - Análise comportamental
 - Isolamento de processos
 
-## 📚 Ferramentas Legítimas Similares
+##  Ferramentas Legítimas Similares
 
 Para fins legítimos de monitoramento:
 - Windows Event Viewer
@@ -197,7 +197,7 @@ Para fins legítimos de monitoramento:
 - Process Monitor (análise de processos)
 - Ferramentas de administração de TI
 
-## 🔒 Proteção Contra Key Loggers
+##  Proteção Contra Key Loggers
 
 ```python
 # Usar autenticação biométrica
@@ -207,7 +207,7 @@ Para fins legítimos de monitoramento:
 # Verificação de integridade de sistema
 ```
 
-## 📄 Estrutura do Email Enviado
+##  Estrutura do Email Enviado
 
 ```
 To: seu_email@gmail.com
@@ -218,12 +218,12 @@ Content-Type: text/plain; charset="utf-8"
 [Conteúdo do log - até 1000 caracteres]
 ```
 
-## 🛑 Como Parar o Programa
+##  Como Parar o Programa
 
 - Pressione a tecla `ESC`
 - Ou encerre o processo (Ctrl+C no terminal)
 
-## 🚨 Sinais de Alerta
+##  Sinais de Alerta
 
 Se você suspeita que seu computador está infectado com um key logger:
 
@@ -234,7 +234,7 @@ Se você suspeita que seu computador está infectado com um key logger:
 5. **Resetar Senhas** - De outro dispositivo limpo
 6. **Procurar Ajuda Profissional** - Se persistir
 
-## 📋 Checklist de Segurança
+##  Checklist de Segurança
 
 - [ ] Nunca use este código em máquinas alheias
 - [ ] Use apenas em seu próprio dispositivo para aprendizado
@@ -244,17 +244,17 @@ Se você suspeita que seu computador está infectado com um key logger:
 - [ ] Proteja seus próprios dispositivos
 - [ ] Respeite a privacidade dos outros
 
-## 📄 Licença
+##  Licença
 
 Este projeto não possui licença especificada.
 
-## 👨‍💻 Autor
+##  Autor
 
 [deVictorS](https://github.com/deVictorS)
 
 ---
 
-## ⚖️ AVISO FINAL
+##  AVISO FINAL
 
 Este código é fornecido **APENAS** para fins educacionais em um ambiente controlado e pessoal. 
 
